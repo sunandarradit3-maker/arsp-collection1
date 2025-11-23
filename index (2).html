@@ -1,0 +1,250 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARSP COLLECTION | Billionaire Gear</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        darkBg: '#050505',
+                        panel: '#101010'
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* CSS Manual untuk memastikan tampilan Emas Mewah */
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+        
+        .text-gold-gradient {
+            background: linear-gradient(90deg, #BF953F, #FCF6BA, #B38728, #FBF5B7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .border-gold-gradient {
+            border-image: linear-gradient(to right, #BF953F, #FBF5B7, #BF953F) 1;
+        }
+
+        .glass-panel {
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Tombol Mengkilap */
+        .btn-luxury {
+            background: linear-gradient(45deg, #BF953F, #AA771C);
+            color: #000;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 0 15px rgba(191, 149, 63, 0.5);
+            transition: all 0.3s;
+        }
+        .btn-luxury:active {
+            transform: scale(0.95);
+            box-shadow: 0 0 5px rgba(191, 149, 63, 0.8);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-black">
+
+    <nav class="fixed top-0 w-full z-50 bg-black/90 border-b border-white/10 backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif font-bold text-white tracking-widest">
+                ARSP<span class="text-gold">.</span>
+            </div>
+            <a href="https://wa.me/6287739435496" class="bg-white/10 px-4 py-2 rounded border border-white/20 text-xs font-bold uppercase hover:bg-gold hover:text-black transition">
+                <i class="fab fa-whatsapp text-lg mr-1"></i> Hubungi
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-30">
+            <img src="https://images.unsplash.com/photo-1642104704074-907c0698b98d?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 z-0 bg-gradient-to-b from-darkBg via-darkBg/90 to-darkBg"></div>
+
+        <div class="relative z-10 container mx-auto text-center">
+            <span class="inline-block py-1 px-3 border border-gold/50 rounded-full text-[10px] text-gold uppercase tracking-[0.2em] mb-6">
+                Established 2021 • Bandung
+            </span>
+            <h1 class="text-5xl md:text-7xl font-serif text-white leading-tight mb-4">
+                TRADER <br> <span class="text-gold-gradient">LIFESTYLE</span>
+            </h1>
+            <p class="text-gray-400 text-sm md:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+                Toko ini dibuat oleh Trader Muda Indonesia. Perlengkapan tempur digital & fisik terbaik untuk masa depan Anda.
+            </p>
+            
+            <div class="grid grid-cols-2 gap-4 max-w-lg mx-auto mb-8 border-t border-b border-white/10 py-6">
+                <div>
+                    <div class="text-2xl font-bold text-white">10.000+</div>
+                    <div class="text-[10px] uppercase text-gray-500 tracking-widest">Happy Clients</div>
+                </div>
+                <div>
+                    <div class="text-2xl font-bold text-white">4.8 <i class="fas fa-star text-gold text-sm"></i></div>
+                    <div class="text-[10px] uppercase text-gray-500 tracking-widest">Store Rating</div>
+                </div>
+            </div>
+
+            <a href="#produk" class="btn-luxury px-8 py-4 inline-block rounded w-full md:w-auto">
+                Lihat Katalog
+            </a>
+        </div>
+    </section>
+
+    <section id="produk" class="py-16 px-6 bg-darkBg relative">
+        <div class="container mx-auto">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl font-serif text-white">Premium <span class="text-gold italic">Gear</span></h2>
+                <div class="h-[1px] bg-white/20 flex-grow ml-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="glass-panel p-4 rounded-lg group hover:border-gold transition duration-300">
+                    <div class="relative h-64 mb-4 overflow-hidden rounded">
+                        <span class="absolute top-2 right-2 bg-gold text-black text-[10px] font-bold px-2 py-1 z-10">BEST SELLER</span>
+                        <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Topi Trader Elite</h3>
+                        <div class="text-gold text-xs font-bold"><i class="fas fa-star"></i> 4.8</div>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-4">Fashion statement untuk komunitas trader.</p>
+                    <div class="flex justify-between items-center border-t border-white/10 pt-4">
+                        <div>
+                            <div class="text-xs text-gray-600 line-through">Rp 450.000</div>
+                            <div class="text-lg font-bold text-gold">Rp 149.000</div>
+                        </div>
+                        <a href="https://wa.me/6287739435496?text=Halo%20ARSP,%20saya%20mau%20order%20Topi" class="bg-white text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-gold transition">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-lg group hover:border-gold transition duration-300">
+                    <div class="relative h-64 mb-4 overflow-hidden rounded">
+                        <span class="absolute top-2 right-2 bg-red-600 text-white text-[10px] font-bold px-2 py-1 z-10">RARE TOOL</span>
+                        <img src="https://images.unsplash.com/photo-1558494949-ef526b004297?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">CyberSec Toolkit</h3>
+                        <div class="text-gold text-xs font-bold"><i class="fas fa-star"></i> 4.9</div>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-4">Tools penetrasi jaringan & keamanan data.</p>
+                    <div class="flex justify-between items-center border-t border-white/10 pt-4">
+                        <div>
+                            <div class="text-xs text-gray-600 line-through">Rp 1.500.000</div>
+                            <div class="text-lg font-bold text-gold">Rp 499.000</div>
+                        </div>
+                        <a href="https://wa.me/6287739435496?text=Halo%20ARSP,%20saya%20mau%20order%20Cyber%20Tools" class="bg-white text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-gold transition">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-lg group hover:border-gold transition duration-300">
+                    <div class="relative h-64 mb-4 overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">VPS High Speed</h3>
+                        <div class="text-gold text-xs font-bold"><i class="fas fa-star"></i> 4.8</div>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-4">Server anti-lemot untuk bot trading 24 jam.</p>
+                    <div class="flex justify-between items-center border-t border-white/10 pt-4">
+                        <div>
+                            <div class="text-xs text-gray-600 line-through">Rp 800.000</div>
+                            <div class="text-lg font-bold text-gold">Rp 299.000</div>
+                        </div>
+                        <a href="https://wa.me/6287739435496?text=Halo%20ARSP,%20saya%20mau%20order%20VPS" class="bg-white text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-gold transition">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-lg group hover:border-gold transition duration-300">
+                    <div class="relative h-64 mb-4 overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Ebook Secret</h3>
+                        <div class="text-gold text-xs font-bold"><i class="fas fa-star"></i> 4.8</div>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-4">Strategi market rahasia 2025.</p>
+                    <div class="flex justify-between items-center border-t border-white/10 pt-4">
+                        <div>
+                            <div class="text-xs text-gray-600 line-through">Rp 350.000</div>
+                            <div class="text-lg font-bold text-gold">Rp 99.000</div>
+                        </div>
+                        <a href="https://wa.me/6287739435496?text=Halo%20ARSP,%20saya%20mau%20order%20Ebook" class="bg-white text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-gold transition">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black border-t border-white/10">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-serif text-white mb-10">Trusted by Professionals</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 border border-white/10 rounded-lg bg-white/5">
+                    <div class="flex justify-center text-gold mb-4 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"Awalnya ragu, tapi setelah coba tools cyber-nya, fiturnya gila banget. Sangat worth it!"</p>
+                    <div class="mt-4 font-bold text-white text-sm">- Randy, Jakarta</div>
+                </div>
+                <div class="p-6 border border-white/10 rounded-lg bg-white/5">
+                    <div class="flex justify-center text-gold mb-4 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"VPS stabil parah, bot trading jalan 24 jam lancar jaya. Thanks ARSP."</p>
+                    <div class="mt-4 font-bold text-white text-sm">- Budi, Surabaya</div>
+                </div>
+                <div class="p-6 border border-white/10 rounded-lg bg-white/5">
+                    <div class="flex justify-center text-gold mb-4 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"Topi kualitas mall tapi harga bersahabat. Seller fast respon."</p>
+                    <div class="mt-4 font-bold text-white text-sm">- Aditya, Bandung</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-white/10 bg-panel">
+        <p class="text-white font-serif font-bold text-xl tracking-widest mb-2">ARSP.</p>
+        <p class="text-gray-500 text-xs mb-6">Bandung, Indonesia. Est 2021.</p>
+        <p class="text-gray-600 text-[10px] tracking-widest">&copy; 2025 ARSP COLLECTION. DIBUAT OLEH TRADER MUDA INDONESIA.</p>
+    </footer>
+
+</body>
+</html>
